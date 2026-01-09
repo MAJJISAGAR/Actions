@@ -13,6 +13,13 @@ jobs:
     steps:
       - name: Print Hello Message
         run: echo "Hello from GitHub Actions"
+        
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: List files in repo
+        run: ls -la
+
 
       - name: Check Node Version
         run: node --version
